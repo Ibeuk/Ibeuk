@@ -22,15 +22,19 @@
 
 ## 👨‍💻 About Me
 
-💡 Software Engineer building:
+💡 **Software Engineer & AI Automation Specialist** building:
 
 - 🌐 **Web Applications**
 - 🚀 **SaaS Products**
 - 🤖 **AI Applications**
 - ⚙️ **Automation Systems**
 - 🛠️ **Custom Software**
+- 🐛 **Bug Fixing & Debugging**
+- 💻 **Code Optimization & Maintenance**
+- 🚀 **Application Deployment & DevOps**
+- 🔧 **Code Fixing & Troubleshooting**
 
-✨ Focus: **practical, scalable, useful software**
+✨ **Focus:** Building, fixing, optimizing, and deploying practical, scalable, and reliable software.
 
 </td>
 
