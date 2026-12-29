@@ -126,7 +126,7 @@ Simple → Useful → Reliable → Scalable
 
 Merged pull requests grouped by project. Public maintainer feedback is visible in the linked pull request threads.
 
-**Nozomi** merged: [PR 280](https://github.com/nozomi-lang/nozomi/pull/280) · [PR 417](https://github.com/nozomi-lang/nozomi/pull/417) · [PR 436](https://github.com/nozomi-lang/nozomi/pull/436)
+**Nozomi** merged: [PR 280](https://github.com/nozomi-lang/nozomi/pull/280) · [PR 417](https://github.com/nozomi-lang/nozomi/pull/417) · [PR 436](https://github.com/nozomi-lang/nozomi/pull/436) · [PR 446](https://github.com/nozomi-lang/nozomi/pull/446)
 
 **Propario** merged: [PR 135](https://github.com/schlatter/propario/pull/135) · [PR 147](https://github.com/schlatter/propario/pull/147) · [PR 182](https://github.com/schlatter/propario/pull/182) · [PR 186](https://github.com/schlatter/propario/pull/186) · [PR 188](https://github.com/schlatter/propario/pull/188) · [PR 195](https://github.com/schlatter/propario/pull/195) · [PR 201](https://github.com/schlatter/propario/pull/201)
 
