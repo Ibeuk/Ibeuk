@@ -122,6 +122,26 @@ Simple → Useful → Reliable → Scalable
 
 </div>
 
+## Merged Open Source Contributions
+
+Merged pull requests grouped by project. Public maintainer feedback is visible in the linked pull request threads.
+
+**Nozomi** merged: [PR 280](https://github.com/nozomi-lang/nozomi/pull/280) · [PR 417](https://github.com/nozomi-lang/nozomi/pull/417) · [PR 436](https://github.com/nozomi-lang/nozomi/pull/436)
+
+**Propario** merged: [PR 135](https://github.com/schlatter/propario/pull/135) · [PR 147](https://github.com/schlatter/propario/pull/147) · [PR 182](https://github.com/schlatter/propario/pull/182) · [PR 186](https://github.com/schlatter/propario/pull/186) · [PR 188](https://github.com/schlatter/propario/pull/188) · [PR 195](https://github.com/schlatter/propario/pull/195) · [PR 201](https://github.com/schlatter/propario/pull/201)
+
+**Pathcage** merged: [PR 18](https://github.com/draarivpatel-ui/pathcage/pull/18)
+
+**DBLP Explorer** merged: [PR 232](https://github.com/aliomar139/dblp-explorer/pull/232)
+
+**Shipkeep** merged: [PR 1028](https://github.com/shipkeepdev/shipkeep/pull/1028)
+
+**AppSec Research Library** merged: [PR 26](https://github.com/cyberazy/appsec-research-library/pull/26)
+
+**Cleargrid** merged: [PR 12](https://github.com/kpfkes-dev/cleargrid/pull/12)
+
+**FailMatrix** merged: [PR 44](https://github.com/Mohit-25-tech/FailMatrix/pull/44)
+
 ### 📬 Social Media
 
 <a href="https://ibtex.ibe88agwu.workers.dev/">
